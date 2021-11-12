@@ -52,13 +52,13 @@ VIENNA Advantage is one unified business management suite supporting your transf
 
 [1] https://dergipark.org.tr/tr/download/article-file/454324
 
-[2] https://www.webtekno.com
+[2] https://www.webtekno.com/microsoft-visual-studio-nedir-h92228.html
  
-[3] https://www.argenova.com.tr
+[3] https://www.argenova.com.tr/angular-js-nedir-tercih-etmeli-miyiz
 
-[4] https://ofisdata.com
+[4] https://ofisdata.com/sql-nedir
 
-[5] https://teknodestek.com.tr 
+[5] https://teknodestek.com.tr/optical-character-recognition-ocr-nedir/ 
 
 [6] https://www.betabreakers.com/what-is-an-intuitive-interface/ 
 
