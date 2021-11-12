@@ -11,7 +11,7 @@
 ## Abstract
 In Çankaya University, course transfers(or credit transfers) are made for three reasons in accordance with the regulations and directives; Undergraduate transfer, vertical transfer (via national DGS exam), and courses taken and completed at other universities (i.e., during summer school). During this period lots of request forms are signed and send to departments and all forms must be inspected by related instructor. Since all these operations are carried out by single person with in a limited time period, it is error prone . To minimize the mistakes due to nature of the process and reduce the overall processing time, there is a need for a web based course transfer automation system for the faculty which will help transfer coordinators manage course transfer process.
 
-## Similar Systems to our Project# 
+## Similar Systems to our Project
 DocuWare Document Management System
 As AVANTGARDE SOFTWARE, we start the process by first listening to your needs and priorities. Then, we design features such as document detection, archiving, extraction and processing of metadata, and automation of workflows in accordance with your company's processes DocuWare is a no-code ready-to-use platform. Available as cloud-based, DocuWare can work either as a standalone workflow solution or as an integrated extension to your finance, sales or human resources software.[9]
 
