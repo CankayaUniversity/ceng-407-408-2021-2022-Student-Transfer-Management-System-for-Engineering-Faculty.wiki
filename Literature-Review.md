@@ -11,6 +11,28 @@
 ## Abstract
 In Çankaya University, course transfers(or credit transfers) are made for three reasons in accordance with the regulations and directives; Undergraduate transfer, vertical transfer (via national DGS exam), and courses taken and completed at other universities (i.e., during summer school). During this period lots of request forms are signed and send to departments and all forms must be inspected by related instructor. Since all these operations are carried out by single person with in a limited time period, it is error prone . To minimize the mistakes due to nature of the process and reduce the overall processing time, there is a need for a web based course transfer automation system for the faculty which will help transfer coordinators manage course transfer process.
 
+## Risk Elements in STMS[2]
+### TECHNICAL-SIDED RISKS:
+* Security
+* STMS perception
+* System Preference
+* Technical Compatibility
+### MANAGEMENT SIDED RISKS:
+* Organizational Change
+* Staff
+* Experience
+* Project Management
+* Communication
+* Documentation
+### FREQUENT PROBLEMS
+* Low computer literacy of the staff and fear of computers
+* Lack of full support from top management
+* Business processes for undefined and/or non-standardized document management.
+* Duties and responsibilities are not clearly defined in the STMS configuration process
+* Problems with application software, such as not being user-friendly
+* Increased workload(To carry out document-related transactions in the physical environment as well as in the electronic environment.)
+* Lack of experience (inexperience of the institution personnel and company personnel configuring STMS).
+
 ## System Frameworks
 
 ### What is the Microsoft Visual Studio?
@@ -29,6 +51,12 @@ SQL is a database system that you can use to easily manage data. The acronym SQL
 
 These software, called 'Optical Character Recognition' or 'Optical Character Reader', are software developed to transfer the texts in a scanned document, a photograph, a handwritten text to the computer environment. Under normal conditions, graphic files transferred to the computer via a browser are perceived as images by the computer. The texts in this graphic file can be analyzed by 'OCR' software and converted into a text file. Thus, the text will be transferred to the computer without the need to use a keyboard. Data that has been textured with 'OCR' are data that can be edited. Text files take up less space on the computer than image files. Although the error rate of 'OCR' software is not zero, its use has become quite common today. When it comes to converting photos to text, what is meant is 'OCR' software.[5]
 
+## Intuitive Design
+An intuitive interface is an interface that works exactly as the user expects it to. For example, when a user sees a button, they assume that if they click that button it will perform a specific action. We don’t have to think about how that button works, we just know how it works. Good intuitive design, then, is user-friendly and offers good UX.[6]
+
+As for website design, the design is intuitive as long as the user can complete the task without interruption. On the other hand, intuitive design changes focus Users' items are not related to their task. [7]
+
+Intuitive User Interface is a user-friendly UI without having to get lost, confused, guessing, experimenting, reading a manual book, or even asking the others.[8]
 
 ## Similar Systems to our Project
 ### DocuWare Document Management System
