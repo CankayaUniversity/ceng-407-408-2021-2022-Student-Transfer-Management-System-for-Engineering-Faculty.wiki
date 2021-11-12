@@ -6,4 +6,4 @@
 *  Zehra Ece Akdemir c1811002@student.cankaya.edu.tr
 
 # Advisor
-*  Dr. Öğr. Üyesi Abdül Kadir GÖRÜR
+*  Dr. Öğr. Üyesi Abdül Kadir GÖRÜR 
