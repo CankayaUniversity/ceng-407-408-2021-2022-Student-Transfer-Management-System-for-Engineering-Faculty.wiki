@@ -11,6 +11,25 @@
 ## Abstract
 In Çankaya University, course transfers(or credit transfers) are made for three reasons in accordance with the regulations and directives; Undergraduate transfer, vertical transfer (via national DGS exam), and courses taken and completed at other universities (i.e., during summer school). During this period lots of request forms are signed and send to departments and all forms must be inspected by related instructor. Since all these operations are carried out by single person with in a limited time period, it is error prone . To minimize the mistakes due to nature of the process and reduce the overall processing time, there is a need for a web based course transfer automation system for the faculty which will help transfer coordinators manage course transfer process.
 
+## System Frameworks
+
+### What is the Microsoft Visual Studio?
+
+Microsoft Visual Studio is an IDE for Windows, an integrated development environment. Visual Studio is a useful program for writing native code and code for websites, web applications, and web services along with managed code for all platforms supported by Microsoft Windows, Windows Mobile, Windows CE, .NET Framework, .NET Compact Framework, and Microsoft Silverlight. What distinguishes this program from other similar programs and the reason why it is preferred by users is that it offers various features such as code editor, debugger, GUI design tool and database schema design option, revision control system. [2]
+
+### What is the Angular?
+
+Angular JS is a structural framework for dynamic web applications. Although it allows to use HTML as a template language, one of its biggest advantages is that it is supported by google. For this reason, it is widely used. Angular eliminates most of the code without having to write bulk code, making it an ideal partner to work with almost any server technology found in most browsers. It is completely based on HTML and Javascript. For this reason, there is no need to know and learn any other syntax. It has many different structures such as Data Building, Routing, Templates, which are actively used.[3]
+
+### What is the SQL?
+
+SQL is a database system that you can use to easily manage data. The acronym SQL stands for "Structured Query Language". Contrary to popular belief, SQL is not a programming language. As a sub-language, SQL allows you to perform the operations you want in databases.[4]
+
+### What is the OCR(Optical Character Recognition)?
+
+These software, called 'Optical Character Recognition' or 'Optical Character Reader', are software developed to transfer the texts in a scanned document, a photograph, a handwritten text to the computer environment. Under normal conditions, graphic files transferred to the computer via a browser are perceived as images by the computer. The texts in this graphic file can be analyzed by 'OCR' software and converted into a text file. Thus, the text will be transferred to the computer without the need to use a keyboard. Data that has been textured with 'OCR' are data that can be edited. Text files take up less space on the computer than image files. Although the error rate of 'OCR' software is not zero, its use has become quite common today. When it comes to converting photos to text, what is meant is 'OCR' software.[5]
+
+
 ## Similar Systems to our Project
 DocuWare Document Management System
 As AVANTGARDE SOFTWARE, we start the process by first listening to your needs and priorities. Then, we design features such as document detection, archiving, extraction and processing of metadata, and automation of workflows in accordance with your company's processes DocuWare is a no-code ready-to-use platform. Available as cloud-based, DocuWare can work either as a standalone workflow solution or as an integrated extension to your finance, sales or human resources software.[9]
@@ -28,3 +47,32 @@ VIENNA Advantage
 Enterprise level open source ERP solution with inbuilt CRM, document management system and business intelligence platform. Available on premises and on the cloud. Our customers are medium to large enterprises, multinational corporations and governments. 
 
 VIENNA Advantage is one unified business management suite supporting your transformation towards an intelligent enterprise. Leverage role-based access to critical data and streamline your processes across finance, procurement, manufacturing, HR, service, sales, marketing and more.[13]
+
+## References
+
+[1] https://dergipark.org.tr/tr/download/article-file/454324
+
+[2] https://www.webtekno.com
+ 
+[3] https://www.argenova.com.tr
+
+[4] https://ofisdata.com
+
+[5] https://teknodestek.com.tr 
+
+[6] https://www.betabreakers.com/what-is-an-intuitive-interface/ 
+
+[7] https://tr.phhsnews.com/articles/uiux/intuitive-ui-how-it-can-help-improve-ux.html 
+
+[8] https://uxplanet.org/create-visual-ui-design-for-better-products-14f91e557638 
+
+[9] https://avantgarde-software.com/?gclid=CjwKCAjwoP6LBhBlEiwAvCcthLO_3NuiwHuFjYSs_C5RpHtop46cYsHlr2cs-MQ72YZ34poLJMlCbBoC1eIQAvD_BwE
+
+[10] https://ebysportal.saglik.gov.tr/TR,2006/elektronik-belge-yonetim-sistemi-nedir.html
+
+[11] https://envision.infofort.com/tr/about/ 
+
+[12] https://www.m-files.com
+
+[13] https://www.viennaadvantage.com 
+
