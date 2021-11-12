@@ -1,7 +1,7 @@
 # Literature Review
 ## Contents
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Literature-Review#abstract)
-* Introduction
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Literature-Review#introduction)
 * [Risk Elements in STMS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Literature-Review#risk-elements-in-stms)
 * [System Frameworks](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Literature-Review#system-frameworks)
 * [Intuitive Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Literature-Review#intuitive-design)
