@@ -1,4 +1,4 @@
-# Software Requirements Specification 
+## # Software Requirements Specification 
 ## Table of Contents
 * Abstract
 1.  Introduction 
@@ -80,3 +80,24 @@ The coordinator users shall be able to assign an assistant for themselves in the
 The lecturer users shall be able to review the course requests and approve or deny them.
 The head of department shall be able to review all students' information and review the actions of the coordinator and lecturers. 
 
+## Software System Attributes
+
+### Reliability
+
+The system is intended to be one hundred percent reliable. The system can be updated at any time. This way, reliability is ensured.
+
+### Availability
+
+The user will be able to access the system whenever the device has an internet connection.
+
+### Security
+
+Not every system user is allowed to access the information in the database. Only authorized users can access documents. The information of the users will not be shared with the third party application. 
+
+### Maintainability
+
+The system can be updated taking into account the notifications from the users, but the operation of the system can never be changed. Documents in the system will be removed from the system database at the end of each semester.        	
+
+### Portability   
+           
+The system will be supported by operating systems on all devices. The project does not require any external hardware. All database records will be processed on this server.In this way, our system will be portable.  	
