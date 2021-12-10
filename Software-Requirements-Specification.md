@@ -1,30 +1,30 @@
 # Software Requirements Specification 
 ## Table of Contents
 * [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#abstract)
-* Introduction () 
-  - Purpose of Document ()
-  - Scope of Document ()
-  - Definitions, Abbreviations, Acronyms ()
-  - References ()
-* Overall Description
-  - Product Description
-    - System Interfaces
-    - User Interfaces
-    - Hardware Interfaces
-    - Software Interfaces
-    - Communication Interfaces
-    - Operations
-  - User Characteristics
-  -  Constraints
-  - Assumptions and Dependencies
-* Specific Requirements
-  - External Interfaces 
-  - Functional Requirements
-  - Performance Requirements
-  - Database Requirements.
-  - Design Constraints
-  - Software System Attributes
-    - Reliability
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#1-introduction )
+  - [Purpose of Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#11-purpose-of-document)
+  - [Scope of Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#12-scope-of-document)
+  - [Definitions, Abbreviations, Acronyms](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#13-definitions-abbreviations-acronyms)
+  - [References](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#14-references)
+* [Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#2-overall-description)
+  - [Product Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#21-product-description)
+    - [System Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#211-system-interfaces)
+    - [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#212-user-interfaces)
+    - [Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#213-hardware-interfaces)
+    - [Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#214-software-interfaces)
+    - [Communication Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#215-communication-interfaces)
+    - [Operations]()
+  - [User Characteristics]()
+  -  [Constraints]()
+  - [Assumptions and Dependencies]()
+* [Specific Requirements]()
+  - [External Interfaces]() 
+  - [Functional Requirements]()
+  - [Performance Requirements]()
+  - [Database Requirements]()
+  - [Design Constraints]()
+  - [Software System Attributes]()
+    - [Reliability]()
     - Availability
     - Security
     - Maintainability
