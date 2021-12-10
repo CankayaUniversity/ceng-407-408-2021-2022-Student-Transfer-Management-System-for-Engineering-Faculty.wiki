@@ -1,0 +1,82 @@
+# Software Requirements Specification 
+## Table of Contents
+* Abstract
+1.  Introduction 
+1.1. Purpose of Document
+* * Scope of Document
+* * Definitions, Abbreviations, Acronyms
+* * References
+* Overall Description
+* * Product Description
+* * * System Interfaces
+* * * User Interfaces
+* * * Hardware Interfaces
+* * * Software Interfaces
+* * * Communication Interfaces
+* * * Operations
+* * User Characteristics
+* * Constraints
+* * Assumptions and Dependencies
+* Specific Requirements
+* * External Interfaces 
+* * Functional Requirements
+* * Performance Requirements
+* * Database Requirements.
+* * Design Constraints
+* * Software System Attributes
+* * * Reliability
+* * * Availability
+* * * Security
+* * * Maintainability
+* * * Portability
+
+## Abstract
+
+## Introduction
+### Purpose of Document
+This document is a software requirement feature for the web based Student Transfer Management System for Engineering Faculty (STMS) project. The document will not only define the product functions, user characteristics, constraints, and specific requirements of the system but also serve as a basis for the Software Design Document that will be prepared according to IEEE Std 1016-1998 [1].  The main objective of the project is a course transfer automation system that is needed for the faculty to help the transfer coordinators manage the course transfer process in order to minimize the errors arising from the nature of the process and reduce the total processing time. 
+
+### Scope of Document
+
+### Definitions, Abbreviations, Acronyms
+
+### References
+
+## Overall Description
+This section of the SRS describes the general factors that affect the Student Transfer Management System for Engineering Faculty and its requirements. This part provides a background for those requirements, which are defined in detail in Section 3 of the SRS, and makes them easier to understand. 
+
+### Product Description
+The STMS allows transfer coordinators to manage the course transfer process which leads to minimizing the mistakes and reducing the overall processing time. In Çankaya University, course transfers(or credit transfers) are made for three reasons in accordance with the regulations and directives; Undergraduate transfer, vertical transfer (via national DGS exam), and courses taken and completed at other universities (i.e., during summer school).With the Student Transfer Management System for Engineering Faculty during this period all the requested forms will no longer be submitted, processed and sent to departments physically. 
+
+#### System Interfaces
+The system will access the email and personal information of the lecturers in the university from student affairs in order to integrate them into the database of the system.At the same time, the system will access the course curriculum information of the departments from student affairs in order to integrate it into the database.
+
+#### User Interfaces
+The system has 5  interfaces, such as admin, student, coordinator, lecturers and head of department.
+The admin user is in charge of the system and gives the needed lecturers authorization within the system. The admin is not responsible with the student transfers. 
+
+The student creates an account and completes their profile by uploading a scanned version of their transcript, filling the course equivalence opinion request (coer) form
+, adding personal information such as phone number, e-mail etc. and information about their nationality to the STMS. 
+
+The coordinator is also required to create an account. After all the students have completed their course equivalence opinion request (coer) form and their transcript information the coordinator is able to examine the requests by screening all the individual students information. On one side of the screen the coordinator is able to view the students transcript and request form and on the other side of the screen he/she can create the list of courses according to the transcript, course name, course code and course credit. The finished course list will be sended to the head of department to review and submit the lists to the respective departments. The coordinators are able to review all the action statuses within the system and send reminders if needed.
+ 
+The lecturers are not required to create an account since they won’t use the system as much as the coordinator. For easy access to the STMS after the department heads send the lists of courses to the departments, lecturers will receive an email with a time-limited link that provides access to the system. The lecturers are required to review the courses for course equivalency and approve or deny the request with the help of buttons. 
+
+After all lecturers review the course equivalencies, the coordinator reviews the final course list and the head of department reviews and approves the final request forms.The head of department can review all the actions within the system and inspect the taken actions. As an output the system creates a list of the approved courses. 
+
+#### Hardware Interfaces
+For users, there are no hardware interfaces required to run the software other than a computer capable of serving and displaying web pages.
+
+#### Software Interfaces
+The system will be hosted on .NET Angular JS WINDOWS Hosting. The system depends on SQL for persistent data storage. For serving web pages and communicating with databases, .NETFramework version 3.5 is used.
+
+#### Communication Interfaces
+An internet connection is required to run the system. The default communication protocol, encrypted communication control protocol, TCP / IP Internet protocol, the basic protocol provided by Windows Server and used between the web server with port 21 and the client will be used.
+
+#### Operations
+The admin user shall be able to authorize required lecturers with user roles as required. 
+The student users shall be able to fill the course equivalence opinion request (coer) form, upload their transcript, enter personal data.
+The coordinator users shall be able to assign an assistant for themselves in the system, create a list of courses for each student and view personal information of students.
+The lecturer users shall be able to review the course requests and approve or deny them.
+The head of department shall be able to review all students' information and review the actions of the coordinator and lecturers. 
+
