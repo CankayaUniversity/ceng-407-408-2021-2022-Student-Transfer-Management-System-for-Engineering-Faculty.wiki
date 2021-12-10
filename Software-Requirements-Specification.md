@@ -1,34 +1,34 @@
 # Software Requirements Specification 
 ## Table of Contents
-* Abstract
-1.  Introduction 
-1.1. Purpose of Document
-* * Scope of Document
-* * Definitions, Abbreviations, Acronyms
-* * References
+* [Abstract](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#abstract)
+* Introduction () 
+  - Purpose of Document ()
+  - Scope of Document ()
+  - Definitions, Abbreviations, Acronyms ()
+  - References ()
 * Overall Description
-* * Product Description
-* * * System Interfaces
-* * * User Interfaces
-* * * Hardware Interfaces
-* * * Software Interfaces
-* * * Communication Interfaces
-* * * Operations
-* * User Characteristics
-* * Constraints
-* * Assumptions and Dependencies
+  - Product Description
+    - System Interfaces
+    - User Interfaces
+    - Hardware Interfaces
+    - Software Interfaces
+    - Communication Interfaces
+    - Operations
+  - User Characteristics
+  -  Constraints
+  - Assumptions and Dependencies
 * Specific Requirements
-* * External Interfaces 
-* * Functional Requirements
-* * Performance Requirements
-* * Database Requirements.
-* * Design Constraints
-* * Software System Attributes
-* * * Reliability
-* * * Availability
-* * * Security
-* * * Maintainability
-* * * Portability
+  - External Interfaces 
+  - Functional Requirements
+  - Performance Requirements
+  - Database Requirements.
+  - Design Constraints
+  - Software System Attributes
+    - Reliability
+    - Availability
+    - Security
+    - Maintainability
+    - Portability
 
 ## Abstract
 
