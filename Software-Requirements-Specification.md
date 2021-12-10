@@ -87,10 +87,14 @@ The head of department shall be able to review all students' information and rev
 
 ## 3. Specific Requirements
 ### 3.1. External Interfaces
+The system shall be able to get the departments course curriculum information and the email and personal information of the lecturers in the university from student affairs in order to integrate them into the database of the system.
+
 ### 3.2. Functional Requirements
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
 ### 3.5. Design Constraints
+The Intuitive design of the system will be developed according to the usability topics; visibility of system status, user control and freedom, consistency and standards, efficiency of use, aesthetic and minimalist design, help and documentation and error handling are the focus points to develop a user friendly system.
+
 ### 3.6. Software System Attributes
 #### 3.6.1. Reliability
 The system is intended to be one hundred percent reliable. The system can be updated at any time. This way, reliability is ensured.
