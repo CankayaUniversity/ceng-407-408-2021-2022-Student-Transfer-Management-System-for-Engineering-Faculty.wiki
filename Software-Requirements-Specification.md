@@ -47,7 +47,7 @@ This document is a software requirement feature for the web based Student Transf
 | SRS           | Software Requirements Specification |
 | DGS           | Dikey Geçiş Sınavı |
 | i.e.          |  id est, which is Latin for “that is.”  |
-| .NET          |  a software framework developed by Microsoft that runs primarily on Microsoft Windows |
+| .NET          |  a framework that provides a programming guidelines that can be used to develop a wide range of applications |
 | SQL           | Structured Query Language |
 | TCP           | Transmission Control Protocol |
 | IP            | Internet Protocol |
