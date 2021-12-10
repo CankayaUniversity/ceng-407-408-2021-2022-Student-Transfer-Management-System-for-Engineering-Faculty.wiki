@@ -40,6 +40,18 @@ This document is a software requirement feature for the web based Student Transf
 
 ### 1.3. Definitions, Abbreviations, Acronyms
 
+| Term          | Definition |
+| ------------- | ------------- |
+| STMS          | Student Transfer Management System for Engineering Faculty  |
+| IEEE          | the Institute of Electrical and Electronics Engineers  |
+| SRS           | Software Requirements Specification |
+| DGS           | Dikey Geçiş Sınavı |
+| i.e.          |  id est, which is Latin for “that is.”  |
+| .NET          |  a software framework developed by Microsoft that runs primarily on Microsoft Windows |
+| SQL           | Structured Query Language |
+| TCP           | Transmission Control Protocol |
+| IP            | Internet Protocol |
+
 ### 1.4. References
 
 ## 2. Overall Description
