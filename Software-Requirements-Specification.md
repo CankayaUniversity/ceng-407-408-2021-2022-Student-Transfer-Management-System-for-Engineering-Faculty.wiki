@@ -1,4 +1,4 @@
-## # Software Requirements Specification 
+##  Software Requirements Specification 
 ## Table of Contents
 * Abstract
 1.  Introduction 
