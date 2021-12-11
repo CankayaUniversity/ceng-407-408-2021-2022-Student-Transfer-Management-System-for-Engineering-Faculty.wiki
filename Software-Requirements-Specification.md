@@ -106,8 +106,24 @@ The coordinator shall be able to send these documents to the related departments
 The coordinator shall be able to take the assessments' results from instructors thanks to this the coordinator shall be able to keep up with the process.
 The coordinator shall be able to create a table that contains accepted courses for the transfer and send it to the departments head.
 
+### Department head:
+The department head shall be able to take the documents from the coordinator and approve them.
+The department head shall be able to decide which instructors will check the courses.
+The department head shall be able to see the accepted courses list and accept or reject the list.
+
+### Instructors:
+The instructors shall be able to reach the system if they get a link with an email.
+The instructors shall be able to accept or reject the related courses.
+
+### Admin:
+The admin shall be able to modify the system.
+The admin shall be able to identify to roles of users.
+
 
 ### 2.3. Constraints
+
+The software development team obeys the IEEE standards [1, 2, 3, 4, 5, 6] for the software development process stated in the references section.
+The system is accessible for only department coordinators, instructors and department heads. Department coordinators and department heads must have a registered e-mail and password. The instructors can only access the system with a link sent by the coordinator. The system only works on a web browser.
 
 ### 2.4. Assumptions and Dependencies
 
@@ -120,6 +136,8 @@ The system shall be able to get the departments course curriculum information an
 ### 3.2. Functional Requirements
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
+
+In this project, we will obtain most of the required data from the student affairs office. First, the student data which are the student's personal information, contact information and transcript of student. As students, we need instructor data because coordinators should have the instructors' contact and department information for assigning the control process. To decide course equivalency, instructors will need transcripts of courses of the Çankaya University. Because of this reason, we have to create data of transcript, we will obtain this data from students' affairs office too.
 ### 3.5. Design Constraints
 The Intuitive design of the system will be developed according to the usability topics; visibility of system status, user control and freedom, consistency and standards, efficiency of use, aesthetic and minimalist design, help and documentation and error handling are the focus points to develop a user friendly system.
 
