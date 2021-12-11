@@ -95,6 +95,18 @@ The head of department shall be able to review all students' information and rev
 
 ### 2.2. User Characteristic
 
+Student:
+Students shall be able to register to the system.
+Students shall be able to upload their transcripts to the system.
+
+Coordinator:
+The coordinator shall be able to register to the system.
+The coordinator shall be able to see the students' appeal and transcript.
+The coordinator shall be able to send these documents to the related departments head according to the departments of courses in the transcript.
+The coordinator shall be able to take the assessments' results from instructors thanks to this the coordinator shall be able to keep up with the process.
+The coordinator shall be able to create a table that contains accepted courses for the transfer and send it to the departments head.
+
+
 ### 2.3. Constraints
 
 ### 2.4. Assumptions and Dependencies
