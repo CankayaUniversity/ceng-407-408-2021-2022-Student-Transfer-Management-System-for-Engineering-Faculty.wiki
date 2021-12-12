@@ -214,57 +214,98 @@ Main Flow:
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SortoutDiagram.png)
 
 User Case Name: Listing approved courses
+
 Actors: Coordinator,
+
 Goal: Coordinators list the courses approved by the instructors
+
 Pre-Condition: 
-*Lessons should be assessed by instructors		
+
+* Lessons should be assessed by instructors
+		
 Post-Condition:
-*Acceptance or rejection of the request
+
+* Acceptance or rejection of the request
+
 Exceptions: 
-*Instructors forget to control the courses
+
+* Instructors forget to control the courses
+
 Main Flow: 
+
 	        1. The coordinator takes the assessed courses
+
                 2. The coordinator tabulates the courses which approved by instructors
+
                 3. The coordinator send the table to the  dean.
+
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/ListingApprovedCourses.png)
 
 User Case Name: Countdown
+
 Actors: System
+
 Goal:To check if the emails sent to the instructors are answered within a certain period of time.
+
 Pre-Condition: 
-*Department heads should choose instructors 
-*System should send e-mail to instructors		
+
+* Department heads should choose instructors 
+
+* System should send e-mail to instructors	
+	
 Post-Condition: 
-*If there is no response within the specified day, the system will send a reminder e-mail. 
+
+* If there is no response within the specified day, the system will send a reminder e-mail. 
+
 Exceptions: 
 
-*If the instructors do not receive an email
-*If email is sent to the wrong instructor 
+* If the instructors do not receive an email
+
+* If email is sent to the wrong instructor 
 
 Main Flow: 
+
 	        1. The system sends an e-mail to the selected instructors about the courses it will check.
+
                 2. The countdown will start after the mail is sent.
+
                 3. If there is no response during the countdown, the system sends a reminder e-mail.
+
                 4. Countdown starts again
+
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Countdown.png)
 
 User Case Name: Mail
+
 Actors: Instructors, Department Heads
+
 Goal: Department heads choose the instructors which is going to check the lessons then system send them a link via e-mail
+
 Pre-Condition: 
-*Choosing the instructors to control the courses by the head of the department
-*Department heads must reach the instructors database		
+
+* Choosing the instructors to control the courses by the head of the department
+
+* Department heads must reach the instructors database	
+	
 Post-Condition: 
-*Lessons controlled by the instructors
+
+* Lessons controlled by the instructors
+
 Exceptions: 
-*Department heads can choose the wrong instructors for courses
+
+* Department heads can choose the wrong instructors for courses
+
 Main Flow: 
+
 	        1. The department heads take the tables of courses which should be approved by instructors
+
                 2. Head of the department selects suitable instructors to check the courses on the list
+
                 3. The system sends an e-mail to the selected instructors about the courses it will check.
+
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Mail.png)
