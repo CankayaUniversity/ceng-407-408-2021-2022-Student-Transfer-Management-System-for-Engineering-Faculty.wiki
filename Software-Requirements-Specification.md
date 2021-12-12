@@ -161,6 +161,30 @@ Main Flow:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/RegisterDiagram.jpg)
 
+
+User Case Name: Login
+ 
+Actors: User (Student, Dean, Coordinator, Head of department)
+
+Goal: Users login to the system with their account information
+
+Pre-Condition: 
+
+* Whether the user is registered in the system
+
+Post-Condition:
+
+* The user logs into the system.
+* The user gains access to the system.
+
+Exceptions: 
+
+* The user information entered may be incomplete or incorrect.
+
+Main Flow: 
+
+* User enters e-mail and password information
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/LoginDiagram.png)
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SortoutDiagram.png)
