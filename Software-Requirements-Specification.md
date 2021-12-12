@@ -159,8 +159,12 @@ Main Flow:
 * If the registered person is a student, he/she uploads his/her school information, which department he/she studied.
 * Student and user create a password.
 
-
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/RegisterDiagram.jpg)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/LoginDiagram.png)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SortoutDiagram.png)
+
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
 
