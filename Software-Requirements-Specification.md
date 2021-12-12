@@ -136,6 +136,7 @@ It is assumed that each user logs into the system via a device and a browser tha
 The system shall be able to get the departments course curriculum information and the email and personal information of the lecturers in the university from student affairs in order to integrate them into the database of the system.
 
 ### 3.2. Functional Requirements
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/RegisterDiagram.jpg)
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
 
