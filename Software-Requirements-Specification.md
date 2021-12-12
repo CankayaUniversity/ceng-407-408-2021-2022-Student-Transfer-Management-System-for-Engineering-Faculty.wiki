@@ -233,11 +233,11 @@ Exceptions:
 
 Main Flow: 
 
-	        1. The coordinator takes the assessed courses
+* The coordinator takes the assessed courses
 
-                2. The coordinator tabulates the courses which approved by instructors
+* The coordinator tabulates the courses which approved by instructors
 
-                3. The coordinator send the table to the  dean.
+* The coordinator send the table to the  dean.
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/ListingApprovedCourses.png)
@@ -266,13 +266,13 @@ Exceptions:
 
 Main Flow: 
 
-	        1. The system sends an e-mail to the selected instructors about the courses it will check.
+* The system sends an e-mail to the selected instructors about the courses it will check.
 
-                2. The countdown will start after the mail is sent.
+* The countdown will start after the mail is sent.
 
-                3. If there is no response during the countdown, the system sends a reminder e-mail.
+* If there is no response during the countdown, the system sends a reminder e-mail.
 
-                4. Countdown starts again
+* Countdown starts again
 
 
 
@@ -300,11 +300,11 @@ Exceptions:
 
 Main Flow: 
 
-	        1. The department heads take the tables of courses which should be approved by instructors
+* The department heads take the tables of courses which should be approved by instructors
 
-                2. Head of the department selects suitable instructors to check the courses on the list
+* Head of the department selects suitable instructors to check the courses on the list
 
-                3. The system sends an e-mail to the selected instructors about the courses it will check.
+* The system sends an e-mail to the selected instructors about the courses it will check.
 
 
 
