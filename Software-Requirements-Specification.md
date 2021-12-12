@@ -159,11 +159,9 @@ Exceptions:
  
 Main Flow: 
 
-•	Student and user enter their name, surname, e-mail address information.
-
-•	 If the registered person is a student, he/she uploads his/her school information, which department he/she studied.
-
-•	Student and user create a password.
+* Student and user enter their name, surname, e-mail address information.
+* If the registered person is a student, he/she uploads his/her school information, which department he/she studied.
+* Student and user create a password.
 
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/RegisterDiagram.jpg)
