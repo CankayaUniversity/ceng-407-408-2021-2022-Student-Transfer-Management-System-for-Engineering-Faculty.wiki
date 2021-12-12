@@ -146,16 +146,12 @@ Goal: Creating an account for users
 Pre-Condition: Validity of Student Certificate 
 
 Post-Condition:
-
-•	System saves student’s and user’s information. 
-
-•	Student and user have an account on the system. 
+* System saves student’s and user’s information. 
+* Student and user have an account on the system. 
 
 Exceptions: 
-
-•	Student and user can enter an invalid email address or department information. 
-
-•	Account can be already exists.
+* Student and user can enter an invalid email address or department information. 
+* Account can be already exists.
  
 Main Flow: 
 
