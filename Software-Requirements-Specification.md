@@ -238,8 +238,10 @@ Pre-Condition:
 Post-Condition: 
 *If there is no response within the specified day, the system will send a reminder e-mail. 
 Exceptions: 
+
 *If the instructors do not receive an email
 *If email is sent to the wrong instructor 
+
 Main Flow: 
 	        1. The system sends an e-mail to the selected instructors about the courses it will check.
                 2. The countdown will start after the mail is sent.
