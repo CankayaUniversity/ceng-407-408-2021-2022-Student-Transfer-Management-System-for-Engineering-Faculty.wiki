@@ -136,6 +136,22 @@ It is assumed that each user logs into the system via a device and a browser tha
 The system shall be able to get the departments course curriculum information and the email and personal information of the lecturers in the university from student affairs in order to integrate them into the database of the system.
 
 ### 3.2. Functional Requirements
+
+User Case Name: Register 
+Actors: Student, User(Dean, Coordinator, Head of department)
+Goal: Creating an account for users
+Pre-Condition: Validity of Student Certificate 
+Post-Condition:
+•	System saves student’s and user’s information. 
+•	Student and user have an account on the system. 
+Exceptions: 
+•	Student and user can enter an invalid email address or department information. 
+•	Account can be already exists. 
+Main Flow: 
+•	Student and user enter their name, surname, e-mail address information.
+•	 If the registered person is a student, he/she uploads his/her school information, which department he/she studied.
+•	Student and user create a password.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/RegisterDiagram.jpg)
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
