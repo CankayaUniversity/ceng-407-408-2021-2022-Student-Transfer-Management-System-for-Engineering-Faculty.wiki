@@ -143,7 +143,8 @@ Actors: Student, User(Dean, Coordinator, Head of department)
 
 Goal: Creating an account for users
 
-Pre-Condition: Validity of Student Certificate 
+Pre-Condition: 
+* Validity of Student Certificate 
 
 Post-Condition:
 * System saves student’s and user’s information. 
@@ -186,6 +187,29 @@ Main Flow:
 * User enters e-mail and password information
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/LoginDiagram.png)
+
+User Case Name: Sort out accepted courses
+
+Actors: Coordinator
+
+Goal: Sort out the accepted courses and sending the accepted courses to the relevant department heads 
+
+Pre-Condition:
+
+* Coordinator accesses students' transcripts 
+* Coordinator reaches the curricula of the departments in the school
+
+Post-Condition:
+
+* Department heads access accepted courses information
+
+Main Flow:
+ 
+* The coordinator accesses the transcripts of the students thanks to the system
+* The coordinator reaches the curricula of the relevant departments.
+* The transcripts and the courses in the curriculum are compared and sorted by the coordinator.
+* Accepted courses are delivered to the relevant department heads.
+
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SortoutDiagram.png)
 
