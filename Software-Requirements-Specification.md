@@ -137,7 +137,7 @@ The system shall be able to get the departments course curriculum information an
 
 ### 3.2. Functional Requirements
 
-User Case Name: Register
+Use Case Name: Register
  
 Actors: Student, User(Dean, Coordinator, Head of department)
 
@@ -162,9 +162,8 @@ Main Flow:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/RegisterDiagram.jpg)
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Student%20document%20upload.png)
 
-User Case Name: Login
+Use Case Name: Login
  
 Actors: User (Student, Dean, Coordinator, Head of department)
 
@@ -189,7 +188,7 @@ Main Flow:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/LoginDiagram.png)
 
-User Case Name: Sort out accepted courses
+Use Case Name: Sort out accepted courses
 
 Actors: Coordinator
 
@@ -214,7 +213,7 @@ Main Flow:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SortoutDiagram.png)
 
-User Case Name: Listing approved courses
+Use Case Name: Listing approved courses
 
 Actors: Coordinator,
 
@@ -243,7 +242,7 @@ Main Flow:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/ListingApprovedCourses.png)
 
-User Case Name: Countdown
+Use Case Name: Countdown
 
 Actors: System
 
@@ -279,7 +278,7 @@ Main Flow:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Countdown.png)
 
-User Case Name: Mail
+Use Case Name: Mail
 
 Actors: Instructors, Department Heads
 
@@ -308,8 +307,74 @@ Main Flow:
 * The system sends an e-mail to the selected instructors about the courses it will check.
 
 
-
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Mail.png)
+
+Use Case Name: Student Document Upload
+
+Actors: Student
+
+Goal: Uploading scanned version of their Transcript and filling the course equivalence opinion request (coer) form.
+
+Pre- Condition: 
+* Students shall be logged in to the system
+
+Post- Condition: 
+* Coordinator, head of department and lecturers shall be able to view the documents
+
+Exceptions: 
+* The scanned transcript shall at least have the resolution of 300dpi 
+
+Main Flow:
+* Student shall upload their pre scanned transcript to the upload field
+* Student shall fill the course equivalence opinion request (coer) form
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Student%20document%20upload.png)
+
+Use Case Name: Defining User Roles
+
+Actors: Admin
+
+Goal: The admin shall be able to authorize lecturers within the university for user roles in the system.
+
+Pre-Condition: 
+* The admin shall be pre-determined 
+
+Post- Condition: 
+* Coordinator, head of department and lecturers’ roles shall all be determined.
+
+Exceptions: 
+* Empty roles shall not be allowed 
+
+Main Flow:
+* The admin shall fist authorize the head of department roles
+* The coordinator roles shall be determined
+* The lecturer roles shall be authorized
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Defining%20User%20Roles.png)
+
+Use Case Name: Reviewing Course Requests
+
+Actors: Lecturers
+
+Goal: The lecturer shall be able to accept or reject each course equivalence request for each student.
+
+Pre- Condition: 
+* The lecturer shall receive a email with a link to provide access to the system.
+
+Post- Condition: 
+* The head of department shall accept the revisions of the lecturers.
+
+Exceptions: 
+* The revisions shall be open for change.
+
+Main Flow:
+* The lecturer shall review the course equivalence request of the according student
+* The lecturer shall be able to view the documents of the students .
+* The lecturer shall decide whether to accept or reject the request.
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20Requests.png)
 
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
