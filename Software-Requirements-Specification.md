@@ -376,6 +376,58 @@ Main Flow:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20Requests.png)
 
+User Case Name: Courses Database
+Actors: Admin,Coordinators,Instructors
+Goal: Keeping the necessary information about the courses in the system so that the coordinators and instructors can access the resources to check the equivalence status of the courses.
+Pre-Condition: 
+*Admin must reach the school database for taking courses syllabus. 	
+Post-Condition: 
+Coordinator and instructors must reach the courses database.
+Exceptions: 
+*The content of the courses may change.
+Main Flow: 
+	                1. Admin take the courses syllabus from school database.
+                        2. Make a courses database which reachable from instructors and coordinators.
+                        3. If courses content change admin can update the courses
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20CoursesDatabase.png)
+
+UUser Case Name: Instructor Database
+Actors: Admin,Department Heads
+Goal: Keeping the necessary information about the instructors in the system so that the departments head can choose appropriate instructors to check courses
+Pre-Condition: 
+*Admin must reach the school database for taking instructors’ information. 	
+Post-Condition: 
+Department Heads must reach the courses database.
+Exceptions: 
+* Instructors may leave school or new instructors 
+may come to school
+Main Flow: 
+	                1. Admin take the instructors’ information from school database.
+                        2. Make a instructor database which reachable from department heads
+                        3. If new instructors will come or some instructors leave, the admin can update the database.
+
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20InstructorDatabase.png)
+
+User Case Name: Students Database
+Actors: System,students
+Goal: Keeping the necessary information about the students in the system
+Pre-Condition: 
+* Students must register to the system 	
+Post-Condition: 
+Department Heads, deans, coordinators must reach the student database.
+Exceptions: 
+Students may enter their information incorrectly 
+Main Flow: 
+	                1. Students must create an account by filling out the questions given during registration.
+                        2. The system should store the entered information by creating an updatable database.
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20StudentDatabase.png)
+
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
 
