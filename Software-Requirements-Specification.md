@@ -404,8 +404,6 @@ Main Flow:
 
 * If courses content change admin can update the courses
 
-
-
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20CoursesDatabase.png)
 
 
@@ -434,7 +432,6 @@ Main Flow:
 * Make a instructor database which reachable from department heads
 
 * If new instructors will come or some instructors leave, the admin can update the database.
-
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20InstructorsDatabase.png)
 
