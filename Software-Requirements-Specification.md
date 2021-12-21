@@ -404,7 +404,7 @@ Main Flow:
 
 * If courses content change admin can update the courses
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20CoursesDatabase.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/CoursesDatabase.png)
 
 
 User Case Name: Instructor Database
@@ -461,7 +461,7 @@ Main Flow:
 * The system should store the entered information by creating an updatable database.
 
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Reviewing%20Course%20StudentsDatabase.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/StudentsDatabase.png)
 
 ### 3.3. Performance Requirements
 ### 3.4. Database Requirements
