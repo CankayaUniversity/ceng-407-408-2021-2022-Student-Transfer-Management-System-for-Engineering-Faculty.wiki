@@ -460,7 +460,6 @@ Main Flow:
 
 * The system should store the entered information by creating an updatable database.
 
-
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/StudentsDatabase.png)
 
 ### 3.3. Performance Requirements
