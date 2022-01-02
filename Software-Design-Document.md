@@ -8,8 +8,7 @@
 * [Design Consideration](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#2-design-considerations)
   - [Approach](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#21-approach)
   - [Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#22-tools-used)
-  - [Constraints](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#23-constraints)
-  - [Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#24-assumptions-and-dependencies)
+  
 * [Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#3-architecture)
   - [Software Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#31-software-architecture) 
   - [Hardware Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#32-hardware-architecture)
@@ -58,8 +57,12 @@
 * After the approval of the dean, the curriculum is created for the student.
 
 ### 2.2 Tools Used
-### 2.3 Constraints
-### 2.4 Assumptions and Dependencies
+* The system has many different interfaces for student transfer management system users. It has all the necessary elements to control the application process.
+* Microsoft Visual Studio will be used to lay the foundation of our web page.Microsoft Visual Studio is an IDE for Windows with an integrated development environment.
+* Ms – SQL will be used to store and update information on our website.Ms-SQL is a database type produced by Microsoft.
+* AngularJS will be used so that the information in the web page can be easily integrated into the site. Angular JS is a structural framework for dynamic web applications. It allows the use of HTML as the template language.
+* Html, Css and JavaScript will be used for front-end design of the web page.HTML lets you add content to a web page. CSS determines the design, style and layout of web pages. JavaScript manages the behavior of web pages.
+
 ## 3. Architecture
 ### 3.1 Software Architecture
 ### 3.2 Hardware Architecture
