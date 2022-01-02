@@ -48,6 +48,15 @@
 ### 1.4. Overview
 ## 2. Design Considerations
 ### 2.1 Approach
+* The transcripts and forms uploaded by the students in the registration section will appear in front of the coordinator.
+* The coordinator compares the course syllabus registered in the system with the forms uploaded by the students, and saves the list on the screen for the approval of the dean.
+* The dean completes the approval process by examining the information of the student registered in the system by the coordinator.
+* After the approval of the dean, the system sends an e-mail to the relevant department lecturers.
+* Along with e-mail, lecturers provide access to the system.
+* The courses approved by the lecturers are on the dean's page.
+* The dean checks and approves the action from the lecturers.
+* After the approval of the dean, the curriculum is created for the student.
+
 ### 2.2 Tools Used
 ### 2.3 Constraints
 ### 2.4 Assumptions and Dependencies
