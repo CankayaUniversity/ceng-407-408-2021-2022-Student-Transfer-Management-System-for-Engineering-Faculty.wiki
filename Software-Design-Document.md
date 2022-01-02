@@ -56,6 +56,9 @@
 ### 3.2 Hardware Architecture
 ## 4. System Interface
 ### 4.1 External System Interface
+
+The system shall be able to get the departments course curriculum information and the email and personal information of the lecturers in the university from student affairs in order to integrate them into the database of the system.
+
 ## 5. User Interface Design
 ### 5.1 Register Interfaces
 ### 5.2 Login
