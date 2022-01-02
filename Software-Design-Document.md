@@ -1,45 +1,45 @@
 # Software Design Document
 ## Table of Contents
-* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#1-introduction )
-  - [Purpose of Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#11-purpose-of-document)
-  - [Scope of Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#12-scope-of-document)
-  - [Definitions, Abbreviations, Acronyms](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#13-definitions-abbreviations-acronyms)
-  - [Overview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#14-references)
-* [Design Consideration](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#2-overall-description)
-  - [Approach](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#21-product-description)
-  - [Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#211-system-interfaces)
-  - [Constraints](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#212-user-interfaces)
-  - [Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#213-hardware-interfaces)
-* [Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#3-specific-requirements)
-  - [Software Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#31-external-interfaces) 
-  - [Hardware Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-* [System Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#3-specific-requirements)
-  - [External System Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-* [User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#3-specific-requirements)
-  - [Register Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Coordinator Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Lecturer Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Admin Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Dean Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Update Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-* [Process Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#3-specific-requirements)
-  - [Sequence Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-    - [Admin Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-    - [Coordinator Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-    - [Lecturer Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-    - [Dean Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-    - [Student Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-* [Database Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#3-specific-requirements)
-  - [Student Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Coordiantor Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Dean Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Coordinator](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Dean](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Lecturer](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Course](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
-  - [Liste](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Requirements-Specification#32-functional-requirements)
+* [Introduction](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#1-introduction )
+  - [Purpose of Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#11-purpose-of-document)
+  - [Scope of Document](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#12-scope-of-document)
+  - [Definitions, Abbreviations, Acronyms](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#13-definitions-abbreviations-acronyms)
+  - [Overview](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#14-overview)
+* [Design Consideration](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#2-design-considerations)
+  - [Approach](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#21-approach)
+  - [Tools Used](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#22-tools-used)
+  - [Constraints](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#23-constraints)
+  - [Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#24-assumptions-and-dependencies)
+* [Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#3-architecture)
+  - [Software Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#31-software-architecture) 
+  - [Hardware Architecture](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#32-hardware-architecture)
+* [System Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#4-system-interface)
+  - [External System Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#41-external-system-interface)
+* [User Interface Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#5-user-interface-design)
+  - [Register Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#51-register-interfaces)
+  - [Login](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#52-login)
+  - [Coordinator Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#53-coordinator-interfaces)
+  - [Lecturer Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#54-lecturer-interface)
+  - [Admin Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#55-admin-interface)
+  - [Dean Interface](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#56-dean-interface)
+  - [Update Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#57-update-interface)
+* [Process Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#6-process-design)
+  - [Sequence Diagrams](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#61-sequence-diagrams)
+    - [Admin Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#611-admin-scenario-sequence-diagram)
+    - [Coordinator Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#612-coordinator-scenario-sequence-diagram)
+    - [Lecturer Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#613-lecturer-scenario-sequence-diagram)
+    - [Dean Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#614-dean-scenario-sequence-diagram)
+    - [Student Scenario Sequence Diagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#615-student-scenario-sequence-diagram)
+* [Database Design](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#7-database-design)
+  - [Student Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#71-student-information)
+  - [Coordiantor Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#72-coordinator-information)
+  - [Dean Information](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#73-dean-information)
+  - [Admin](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#74-admin)
+  - [Coordinator](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#75-coordinator)
+  - [Dean](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#76-dean)
+  - [Lecturer](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#77-lecturer)
+  - [Course](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#78-course)
+  - [Liste](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/wiki/Software-Design-Document#79-liste)
 
 ## 1. Introduction
 ### 1.1. Purpose of Document
@@ -57,13 +57,13 @@
 ## 4. System Interface
 ### 4.1 External System Interface
 ## 5. User Interface Design
-### 5.2 Register Interfaces
-### 5.3 Login
-### 5.4 Coordinator Interfaces
-### 5.5 Lecturer Interface
-### 5.6 Admin Interface
-### 5.7 Dean Interface
-### 5.8 Update Interface
+### 5.1 Register Interfaces
+### 5.2 Login
+### 5.3 Coordinator Interfaces
+### 5.4 Lecturer Interface
+### 5.5 Admin Interface
+### 5.6 Dean Interface
+### 5.7 Update Interface
 ## 6. Process Design
 ### 6.1 Sequence Diagrams
 #### 6.1.1 Admin Scenario Sequence Diagram
