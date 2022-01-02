@@ -120,13 +120,63 @@
 | first_name     | nvarchar       |First Name of admin User|
 | last_name      | nvarchar       |Last Name of admin User |
 | password       | nvarchar       |Password of admin User|
-| Dean_ID        | ForeignKey(id) |Auto generated positive integer id for table entry    |
-| Coordinator_ID | ForeignKey(id) |Auto generated positive integer id for table entry    |
-| Student_ID     | ForeignKey(id) |Auto generated positive integer id for table entry    |
-| Lecturer_ID    | ForeignKey(id) |Auto generated positive integer id for table entry    |
+| Dean_ID        | ForeignKey(id) |Foreign Key to Dean Information table    |
+| Coordinator_ID | ForeignKey(id) |Foreign Key to Coordinator Information table    |
+| Student_ID     | ForeignKey(id) |Foreign Key to Student Information table    |
+| Lecturer_ID    | ForeignKey(id) |Foreign Key to Lecturer table    |
 
 ### 7.5 Coordinator 
+
+| Attribute Name | Type           | Description                  |
+| -------------  | -------------  |--------------------------    |
+| Coordinator_ID | ForeignKey(id) |Foreign Key to Coordinator Information table    |
+| Student_ID     | ForeignKey(id) |Foreign Key to Student Information table    |
+| Course_ID      | ForeignKey(id) |Foreign Key to Course table    |
+| Liste_ID       | ForeignKey(id) |Foreign Key to Liste table    |
+| Student_Status | Boolean        |Status of the Course List Status|
+
 ### 7.6 Dean 
+
+| Attribute Name | Type           | Description                  |
+| -------------  | -------------  |--------------------------    |
+| Dean_ID        | ForeignKey(id) |Foreign Key to Dean Information table    |
+| Student_ID     | ForeignKey(id) |Foreign Key to Student Information table    |
+| Liste_ID       | ForeignKey(id) |Foreign Key to Liste table    |
+| Approve_List   | Boolean        |Approve or Rejection status of the Course List |
+
 ### 7.7 Lecturer
+
+| Attribute Name | Type           | Description                  |
+| -------------  | -------------  |--------------------------    |
+| Lecturer_ID    | AutoField      |Auto generated positive integer id for table entry    |
+| email          | nvarchar       |Email address for dean user |
+| first_name     | nvarchar       |First Name of lecturer User|
+| last_name      | nvarchar       |Last Name of lecturer User |
+| department     | nvarchar       |Department  of lecturer User |
+| Student_ID     | ForeignKey(id) |Foreign Key to Student Information table    |
+| Course_ID      | ForeignKey(id) |Foreign Key to Course table    |
+| Liste_ID       | ForeignKey(id) |Foreign Key to Liste table    |
+| Approve_Request| Boolean        |Approve or Rejection status of the Requested Course |
+
 ### 7.8 Course 
+
+| Attribute Name | Type           | Description                  |
+| -------------  | -------------  |--------------------------    |
+| Course_ID      | AutoField      |Auto generated positive integer id for table entry    |
+| department     | nvarchar       |deaprtment information for course schedule |
+| Course_Code    | nvarchar       |Course code information|
+| Course_Name    | nvarchar       |Course name information|
+| Course_Type    | nvarchar       |Course type information |
+| Course_Duration| nvarchar       |Course duration information    |
+| Local_Credit   | int            |Course local credit information|
+| AKTS           | int            |Course European Credit Accumulation and Transfer System information|
+
 ### 7.9 liste
+
+| Attribute Name | Type           | Description                  |
+| -------------  | -------------  |--------------------------    |
+| Liste_ID       | AutoField      |Auto generated positive integer id for table entry    |
+| department     | nvarchar       |deaprtment information for course schedule |
+| Course_Code    | nvarchar       |Course code information|
+| Local_Credit   | int            |Course local credit information|
+
