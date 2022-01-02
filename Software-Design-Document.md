@@ -73,6 +73,19 @@
 #### 6.1.5 Student Scenario Sequence Diagram
 ## 7. Database Design
 ### 7.1 Student Information
+
+| Attribute Name| Type          | Description                  |
+| ------------- | ------------- |--------------------------    |
+| Student_ID    | AutoField     |Auto generated positive integer id for table entry    |
+| email         | nvarchar      |Email address for student user |
+| first_name    | nvarchar      |First Name of Student User|
+| last_name     | nvarchar      |Last Name of Student User |
+| password      | nvarchar      |Password of Student User|
+| TC|no         |  int          | TC number of Student User|
+| Tel_no        |  int          | Telephone number of Student User|
+| transcript    | varchar(max)  | The scanned transcript in pdf format of student user|
+| document      | varchar(max)  | The scanned Course Equivalance Opinion Request Form in pdf format of student user|
+
 ### 7.2 Coordinator Information
 ### 7.3 Dean Information
 ### 7.4 Admin
