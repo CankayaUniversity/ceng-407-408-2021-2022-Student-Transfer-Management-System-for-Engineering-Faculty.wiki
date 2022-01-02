@@ -81,14 +81,50 @@
 | first_name    | nvarchar      |First Name of Student User|
 | last_name     | nvarchar      |Last Name of Student User |
 | password      | nvarchar      |Password of Student User|
-| TC|no         |  int          | TC number of Student User|
+| TC_no         |  int          | Turkish Identification Number of Student User|
 | Tel_no        |  int          | Telephone number of Student User|
 | transcript    | varchar(max)  | The scanned transcript in pdf format of student user|
 | document      | varchar(max)  | The scanned Course Equivalance Opinion Request Form in pdf format of student user|
 
 ### 7.2 Coordinator Information
+
+| Attribute Name | Type          | Description                  |
+| -------------  | ------------- |--------------------------    |
+| Coordinator_ID | AutoField     |Auto generated positive integer id for table entry    |
+| email          | nvarchar      |Email address for coordinator user |
+| first_name     | nvarchar      |First Name of Coordinator User|
+| last_name      | nvarchar      |Last Name of Coordinato User |
+| password       | nvarchar      |Password of Coordinator User|
+| TC_no          |  int          | Turkish Identification Number of Coordinator User|
+| Tel_no         |  int          | Telephone number of Coordinator User|
+
+
 ### 7.3 Dean Information
+
+| Attribute Name | Type          | Description                  |
+| -------------  | ------------- |--------------------------    |
+| Dean_ID        | AutoField     |Auto generated positive integer id for table entry    |
+| email          | nvarchar      |Email address for dean user |
+| first_name     | nvarchar      |First Name of dean User|
+| last_name      | nvarchar      |Last Name of dean User |
+| password       | nvarchar      |Password of dean User|
+| TC_no          |  int          | Turkish Identification Number of dean User|
+| Tel_no         |  int          | Telephone number of dean User|
+
 ### 7.4 Admin
+
+| Attribute Name | Type           | Description                  |
+| -------------  | -------------  |--------------------------    |
+| Admin_ID       | AutoField      |Auto generated positive integer id for table entry    |
+| email          | nvarchar       |Email address for dean user |
+| first_name     | nvarchar       |First Name of admin User|
+| last_name      | nvarchar       |Last Name of admin User |
+| password       | nvarchar       |Password of admin User|
+| Dean_ID        | ForeignKey(id) |Auto generated positive integer id for table entry    |
+| Coordinator_ID | ForeignKey(id) |Auto generated positive integer id for table entry    |
+| Student_ID     | ForeignKey(id) |Auto generated positive integer id for table entry    |
+| Lecturer_ID    | ForeignKey(id) |Auto generated positive integer id for table entry    |
+
 ### 7.5 Coordinator 
 ### 7.6 Dean 
 ### 7.7 Lecturer
