@@ -67,10 +67,25 @@
 ## 6. Process Design
 ### 6.1 Sequence Diagrams
 #### 6.1.1 Admin Scenario Sequence Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/AdminSequence.jpeg)
+
 #### 6.1.2 Coordinator Scenario Sequence Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/CoordinatorSequence.png)
+
 #### 6.1.3 Lecturer Scenario Sequence Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/LecturerSequence.png)
+
 #### 6.1.4 Dean Scenario Sequence Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/DeanSequence.png)
+
 #### 6.1.5 Student Scenario Sequence Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/StudentSequence.png)
+
 ## 7. Database Design
 ### 7.1 Student Information
 
