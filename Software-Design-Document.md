@@ -67,7 +67,7 @@ The purpose of this project is manage the student transfer system by using a web
 
 ## 3. Architecture
 ### 3.1 Software Architecture
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SoftwareArchitecture.png)
 
 ### 3.2 Hardware Architecture
 ## 4. System Interface
