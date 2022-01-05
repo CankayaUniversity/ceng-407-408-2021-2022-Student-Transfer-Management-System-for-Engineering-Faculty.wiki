@@ -89,8 +89,12 @@ The system shall be able to get the departments course curriculum information an
 ### 5.1 Register Interfaces
 ### Student Register 
 Students shall be able to register to the system. There are four input areas which for name, surname, e-mail and creating password and a document upload area for students’ transcript for that purpose and a button to register. 
+### Register for Coordinator and Department Head
+Coordinator and department head shall be able to register to the system. There are four input areas which for name, surname, e-mail and creating password. Also there is a checkbox for choose a title which are coordinator or department head and a button to register.
 
 ### 5.2 Login
+Accounts contain a username and a password. There are two input areas for that purpose and a button to log in. Accounts can be created by students, coordinators and the department heads. The logo is shown in the login page top of the input boxes.
+
 ### 5.3 Coordinator Interfaces
 ### 5.4 Lecturer Interface
 ### 5.5 Admin Interface
