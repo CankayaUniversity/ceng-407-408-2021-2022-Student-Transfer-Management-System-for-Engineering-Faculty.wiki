@@ -70,6 +70,7 @@ The purpose of this project is manage the student transfer system by using a web
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SoftwareArchitecture.png)
 
 ### 3.2 Hardware Architecture
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Ekran Görüntüsü (87).png)
 ## 4. System Interface
 
 The system utilizes MSSQL 15 for long-term data storage. To provide web pages and communicate with databases, Entity Framework version 6.1 is used. For.NET applications, Entity Framework is an object-relational mapping framework. Object-relational mapping allows object-oriented programming languages to use database queries and operations. The system will come with a SQL definition file that details the initial configuration of the data tables, which will be utilized by the agency's administrator to set up persistent data storage.
