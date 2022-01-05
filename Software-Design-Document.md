@@ -42,7 +42,9 @@
 
 ## 1. Introduction
 ### 1.1. Purpose of Document
+The purpose of this project is manage the student transfer system by using a web-based course transfer automation system for the faculty which will help transfer coordinators manage the course transfer process. Our system aims to prevent the problems of losing documents and forgetting the tasks that need to be done and conduct the student transfer management easier, faster, and safer.
 ### 1.2. Scope of Document
+
 ### 1.3. Definitions, Abbreviations, Acronyms
 ### 1.4. Overview
 ## 2. Design Considerations
@@ -65,6 +67,8 @@
 
 ## 3. Architecture
 ### 3.1 Software Architecture
+
+
 ### 3.2 Hardware Architecture
 ## 4. System Interface
 
@@ -74,8 +78,11 @@ The system utilizes MSSQL 15 for long-term data storage. To provide web pages an
 
 The system shall be able to get the departments course curriculum information and the email and personal information of the lecturers in the university from student affairs in order to integrate them into the database of the system.
 
-## 5. User Interface Design
+## 5. Screen Definitions
 ### 5.1 Register Interfaces
+### Student Register 
+Students shall be able to register to the system. There are four input areas which for name, surname, e-mail and creating password and a document upload area for students’ transcript for that purpose and a button to register. 
+
 ### 5.2 Login
 ### 5.3 Coordinator Interfaces
 ### 5.4 Lecturer Interface
