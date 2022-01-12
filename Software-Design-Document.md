@@ -108,7 +108,7 @@ There are necessary areas where it can perform operations such as making necessa
 The Dean's screen includes the most recently accepted courses and student information. There is also a selection area for the dean to admit the student to the school.
 
 ### 5.7 Update Interface
-There are necessary areas where we can make the necessary updates when the course content changes or there is a change in the administrative or teaching staff of the school.
+If there is any change in the information entered during registration, there are places to fill in the required fields again and save them.
 
 ## 6. Process Design
 ### 6.1 Sequence Diagrams
