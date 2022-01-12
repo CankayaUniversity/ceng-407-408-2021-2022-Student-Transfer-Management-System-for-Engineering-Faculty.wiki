@@ -96,19 +96,19 @@ Coordinator and department head shall be able to register to the system. There a
 Accounts contain a username and a password. There are two input areas for that purpose and a button to log in. Accounts can be created by students, coordinators and the department heads. The logo is shown in the login page top of the input boxes.
 
 ### 5.3 Coordinator Interfaces
-On the coordinator screen, there is information about the applicant, the transcript of the applicant, and the school curriculum.
+On the coordinator screen, there is information about the applicant, the transcript of the applicant, and the school curriculum. There is also a panel on the coordinator screen where the departments and departments can select the department heads and send them the relevant courses.
 
 ### 5.4 Lecturer Interface
 There are 2 courses on the screen of the lecturer, one of which is the course that the applicant student has taken at his/her university and the other is the course that is thought to be similar in our university. As a result of this evaluation, there is also an area where it marks whether it is accepted or not.
 
 ### 5.5 Admin Interface
-
+There are necessary areas where it can perform operations such as making necessary interventions to the system and determining roles.
 
 ### 5.6 Dean Interface
 The Dean's screen includes the most recently accepted courses and student information. There is also a selection area for the dean to admit the student to the school.
 
 ### 5.7 Update Interface
-
+There are necessary areas where we can make the necessary updates when the course content changes or there is a change in the administrative or teaching staff of the school.
 
 ## 6. Process Design
 ### 6.1 Sequence Diagrams
