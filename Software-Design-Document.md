@@ -72,7 +72,7 @@ According to the purpose, this system will be used by students who want to trans
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/SoftwareArchitecture.png)
 
 ### 3.2 Hardware Architecture
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/Ekran Görüntüsü (87).png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/HardwareArchitecture.png)
 
 ### 3.3 ER Diagram
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Student-Transfer-Management-System-for-Engineering-Faculty/blob/main/wiki%20images/ER_Diagram.png)
