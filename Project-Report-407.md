@@ -1,6 +1,13 @@
-# Literarure
-## Abstract
+# Abstract
 In Çankaya University, course transfers(or credit transfers) are made for three reasons in accordance with the regulations and directives; Undergraduate transfer, vertical transfer (via national DGS exam), and courses taken and completed at other universities (i.e., during summer school). During this period lots of request forms are signed and send to departments and all forms must be inspected by related instructor. Since all these operations are carried out by single person with in a limited time period, it is error prone . To minimize the mistakes due to nature of the process and reduce the overall processing time, there is a need for a web based course transfer automation system for the faculty which will help transfer coordinators manage course transfer process.
+
+# Özet
+Üniversitemize yatay veya dikey geçiş yapmak isteyen öğrenciler transcriptleri ile başvurup derslerinin denkliğini ve üniversiteye kabulünü bekliyor. Bu esnada derslerin kontrol edilmesi için koordinatörler, bölüm başkanları ve öğretim görevlileri arasında sürekli bir belge alışverişi oluyor ve en son hali dekana gönderilip onay bekleniyor. Bu işlerin elden yürümesi hem zahmetli hem de dosya kaybı veya teslim edilecek belgelerin unutulması gibi işi aksatabilecek sorunlara açık. Bu nedenle sistemin daha  güvenli ve kolay işlemesi açısından transfer işlemlerin bir web sitesi üzerinden yürütüldüğü bir sistem geliştirilecek.
+
+# Intoduction
+This document is an overview for the web based Student Transfer Management System for Engineering Faculty (STMS) project. The documnet includes information about the literature report which gives perspective about similar projects to the Student Transfer management System for Engineering Faculty. The software requirements specifications document outlines the functions and purpose of the future software product, what the system will do and how it will perform. The Software Design Document does not only define the product functions, user characteristics, constraints, and specific requirements of the system but also serve as a basis for the The document will not only define the product functions, user characteristics, constraints, and specific requirements of the system. The Project Report includes all the theoretical  information about the software system
+
+# Literarure
 
 ## Introduction
 The course transfer process is carried at each department by transfer coordinators in a laborious and error-prone manner. The process starts at the department upon receiving hard copies of application forms. The coordinator inspects the documents and extracts the list of courses. For each course, he/she prepares a course equivalence opinion request (coer) form. The coer forms have to be signed by the department's head and sent to the related department for the opinion. The related department returns the forms by either accepting or rejecting the decision. Then the coordinator compiles all these required forms and prepares another form where only the accepted courses are listed. This process is done for each student during the undergraduate  and vertical transfer periods. The request forms, which are examined and signed by the academic staff, are returned to the relevant departments with the necessary decisions. These operations are open for errors because there is limited time for the transactions done by the department coordinator. Also since these documents are transferred by hand there is a high risk of missing the paper. A course transfer automation system is needed for the faculty to help the transfer coordinators manage the course transfer process in order to minimize the errors arising from the nature of the process and reduce the total processing time. The system that we will develop aims to manage the document processes in an easier, more organized and faster way. In the Student Transfer Management System for Engineering Faculty the process starts with the documents uploads by the coordinator. The coordinator will decide which instructors will inspect the document. To perform the decision the system will send a link to the chosen instructors via email. The instructors can reach the system by clicking on the link. The instructor can reach the system without creating an account easily and safely only by using the sended link. By opening the link there will be a page that contains the transcript of the student, the course schedule of the related department and the course equivalence opinion request (coer) form of the related student. On this page the instructor can decide on the course equivalency and accept or reject the request by choosing the according checkbox. After all course equivalencies are checked by the related instructors the STMS will provide a new course schedule for the student as an output which will be approved by the head of department. 
@@ -745,3 +752,41 @@ If there is any change in the information entered during registration, there are
 | department     | nvarchar       |deaprtment information for course schedule |
 | Course_Code    | nvarchar       |Course code information|
 | Local_Credit   | int            |Course local credit information|
+
+# Discussion
+In this section, we will mention the possible problems of the system and possible difficulties in the development phase.
+The Student Transfer Management System for Engineering Faculty will receive some information from the student affairs of our university, and in line with this data, the system will include the syllabus and the information of the faculty members. Student affairs and the systems database we will develop must be compatible with each other and properly integrated. The system needs many different user roles to work properly and we think the biggest challenge we will face will be to integrate them properly. Many users mean many different user role descriptions and functions, in addition, the pages and functions that each user type can access will be different from each other. Most of the processes in our system should be open to update for possible errors that the users of the system we will develop can make during the process. The system should be suitable for updating, not only for possible errors that users can make, but also for information that needs to be updated or changed over time.
+
+# Conclusion
+In summary the fisrt stage of the project was the literature review, where data was collected to examining similar projects and documents made so far. Based on these researches the literature review was created. One of the important documents that was needed to prepare after the literature review was the software requirements specifications document. The software requirements specifications document outlines the functions and purpose of the future software product, what the system will do and how it will perform. Another important document is the software design document. The software design document is written to guide the software developer team through the architecture of the software project. It includes insights about system architecture and details about the user interface design, also information about the database is given. The Project Report includes all the theoretical  information about the software system. After this stage, the plan is to carry out implementations of the Student Transfer management System for Engineering Faculty based on the theoretical documents that have been prepared.
+
+# References
+[1] https://dergipark.org.tr/tr/download/article-file/454324
+
+[2] https://www.webtekno.com/microsoft-visual-studio-nedir-h92228.html
+
+[3] https://www.argenova.com.tr/angular-js-nedir-tercih-etmeli-miyiz
+
+[4] https://ofisdata.com/sql-nedir
+
+[5] https://teknodestek.com.tr/optical-character-recognition-ocr-nedir/
+
+[6] https://www.betabreakers.com/what-is-an-intuitive-interface/
+
+[7] https://tr.phhsnews.com/articles/uiux/intuitive-ui-how-it-can-help-improve-ux.html
+
+[8] https://uxplanet.org/create-visual-ui-design-for-better-products-14f91e557638
+
+[9] https://avantgarde-software.com/?gclid=CjwKCAjwoP6LBhBlEiwAvCcthLO_3NuiwHuFjYSs_C5RpHtop46cYsHlr2cs-MQ72YZ34poLJMlCbBoC1eIQAvD_BwE
+
+[10] https://ebysportal.saglik.gov.tr/TR,2006/elektronik-belge-yonetim-sistemi-nedir.html
+
+[11] https://envision.infofort.com/tr/about/
+
+[12] https://www.m-files.com
+
+[13] https://www.viennaadvantage.com
+
+[14] https://www.edrawsoft.com/article/use-case-diagram-examples.html.
+
+[15] https://www.geeksforgeeks.org/designing-use-cases-for-a-project/.
