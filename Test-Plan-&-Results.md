@@ -1,0 +1,82 @@
+<br />1. INTRODUCTION<br />
+<br />1.1 Version Control<br />
+
+| Version No | Description of Changes| Date|
+| -------------  | -------------  |--------------------------    |
+| 1.0        | First Version |April 1, 2022    |
+
+1.2 Overview<br />
+The use case of Student Transfer Management System for Engineering Faculty has Coordinator, Student, Instructor and 
+admin users which had been determined in SRS document. GUI’s of every user mode will be tested.<br />
+<br />1.3 Scope<br />
+This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test 
+plan.<br />
+<br />1.4 Terminology<br />
+|Acronym|Definition|
+| --  | -------------  |
+|GUI  |Graphical User Interface (GUI)
+
+<br />2. FEATURES TO BE TESTED<br />
+This section lists and gives a brief description of all the major features to be tested. For each major feature there 
+will be a Test Design Specification added at the end of this document.
+
+<br />2.1 Graphical User Interface (GUI)<br />
+In project, graphical user interface components are used. GUI contains all buttons, drop-down lists and charts. We 
+used different GUI’s for each user mode.
+
+<br />3. ITEM PASS/FAIL CRITERIA<br />
+<br />3.1Exit Criteria<br />
+• 100% of the test cases are executed<br />
+• 99.9% of the test cases passed<br />
+• All High and Medium Priority test cases passed
+<br />
+
+4. REFERENCES
+
+[1] Group P202112_SRS, February 15 , 2022
+
+5. TEST DESIGN SPECIFICATIONS
+
+5.1Graphical User Interface (GUI)
+
+5.1.1 Subfeatures to be tested
+
+5.1.1.1 Interface
+
+5.1.1.1.1 Register Button
+
+Student can select the register button. If Register Button is selected, the student will fill information about 
+him/herself.
+
+5.1.1.1.2 Upload Document
+
+Student shall be able to upload his/her transcript and coer form document to the system.
+
+5.1.1.1.3 Signup Button
+
+Student can select the signup button and enter the system
+
+5.1.1.1.4 Admin Role Assignment Drop Down List
+
+Admin user shall be able to select a role from the drop down list.
+
+5.1.1.1.5 Student List Edit Button
+
+User shall be able to select the edit button after clicking coordinator page will be 
+displayed.
+
+5.1.1.1.6 Curriculum Drop Down List
+
+User shall be able to select a department to view the curriculum.
+
+5.1.1.1.7Coordinator Save Button
+
+User shall be able to click the save button to safe the information.
+ 
+5.1.1.1.8Student List Page Button
+
+User shall be able to select the student list page button to return to the student list page. 
+
+5.1.1.1.9Approve / Reject Button
+
+User shall be able to select Approve or Reject to confirm the information.
