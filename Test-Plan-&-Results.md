@@ -112,9 +112,59 @@ displayed.
 
 |TC ID|Requirements |Priority | Scenario Description|
 | --  | ---------   | ------- | ------------------- |
-|SLPB_BTN.07|   | H | Select “Student List Page Button” button. After selecting, 
- Student list page will be displayed.|
+|SLPB_BTN.07|   | H | Select “Student List Page Button” button. After selecting, Student list page will be displayed.|
 
 |TC ID|Requirements |Priority | Scenario Description|
 | --  | ---------   | ------- | ------------------- |
 |AR_BTN.08|   | H | Select “Approve / Reject” button. After selecting, information will be marked as approved or reject|
+
+5.2 Pages
+
+5.2.1 Subfeatures to be tested
+
+5.2.1.1 Register Page
+To register an user to system.
+
+5.2.1.2 Login Page
+To Login to the system
+
+5.2.1.3 Admin Page
+Admin can update an Users Role.
+
+5.2.1.4 Student List Page
+Students registered to the system will be listed to be edited on this page. 
+
+5.2.1.5 Coordinator Page
+Coordinator will be able to view the students information and document and fill in the table with information about 
+courses and assign lecturers to review these information.
+
+5.2.1.6 Lecturer Page
+Lecturer will be able to view the student information and document and decide whether to reject or approve the 
+request.
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|P_REG.01|   | M | User will enter his/her information to register.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|P_LGN.02|   | M |User will enter email and password to Login.|
+ 
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|P_AP.03|   | M |User can update the roles of the users in the system.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|P_STL.04|   | M |Students registered to the system will be listed to be edited on this page.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|P_CORD.05|   | M |Coordinator will be able to view the students information and document and fill in the table with information about courses and assign lecturers to review these information.Students registered to the system will be listed to be edited on this page. |
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|P_LEC.05|   | M |Lecturer will be able to view the student information and document and decide whether to reject or approve the request|
+
+ 
+
