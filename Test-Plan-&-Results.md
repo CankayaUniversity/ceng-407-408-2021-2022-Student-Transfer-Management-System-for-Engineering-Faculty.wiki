@@ -226,3 +226,80 @@ request.
 |Procedure| [A01] Press student list button edit button|
 | |[A02] Navigate to the coordinator page|
 |Cleanup| Go back to previous page|
+
+6.5 CDDL_BTN.05
+|TC_ID| CDDL_BTN.05|
+| --  | ---------   |
+|Purpose| Select a curriculum from the dropdown list|
+|Requirements|Priority High|
+|Estimated Time Needed|1 Minute|
+|Dependency| Coordinator should login the system.|
+|Setup |An coordinator user should be created.|
+|Procedure| [A01] Select “Curriculum” Drop Down List in the Coordinator menu|
+|   | [V01] Selected syllabus will be displayed|
+|Cleanup| -|
+
+6.6 CSB_BTN.06
+|TC_ID| CSB_BTN.06|
+| --  | ---------   |
+|Purpose| Save information filled by coordinator to the system.|
+|Requirements|Priority High|
+|Estimated Time Needed|1 Minute|
+|Dependency| Coordinator should login the system.|
+|Setup |An coordinator user should be created.|
+|Procedure| A01] Select “Save” button in the Coordinator menu.|
+|  |[V01] Information will be saved to system|
+|Cleanup| -|
+
+6.7 P_AP.03
+|TC_ID| P_AP.03|
+| --  | ---------   |
+|Purpose|Admin page to assign User Roles|
+|Requirements|Priority medium|
+|Estimated Time Needed|2 Minute|
+|Dependency| Update button in the admin menu should be selected.|
+|Setup |An admin user should be created|
+|Procedure| [A01] Enter admin’s updated information.|
+| |[V01] Admin information will be updated.|
+|Cleanup| Go back to previous page|
+
+6.8 P_STL.04
+|TC_ID| P_APP.01|
+| --  | ---------   |
+|Purpose|Student List Page|
+|Requirements|Priority high|
+|Estimated Time Needed|2 Minute|
+|Dependency| An Coordinator should be registered.|
+|Setup |An coordinator user should be created|
+|Procedure| [A01] Select Student name to edit from the list|
+| | [A02] Click “edit”|
+|  |[V01] Navigate to coordinator page |
+|Cleanup| Go back to previous page|
+
+6.9 P_CORD.05
+|TC_ID| P_CORD.05|
+| --  | ---------   |
+|Purpose|Coordinator Page.|
+|Requirements|Priority high|
+|Estimated Time Needed|2 Minute|
+|Dependency| A coordinator should be registered.|
+|Setup |A coordinator and student user should be created.|
+|Procedure| [A01] Select curriculum.|
+| |[A02] Fill Student Information List|
+|  | [V01] Application will be accepted.|
+|Cleanup| Go back to previous page|
+
+6.10 P_LEC.06
+|TC_ID| P_LEC.06|
+| --  | ---------   |
+|Purpose|Lecturer Page.|
+|Requirements|Priority medium|
+|Estimated Time Needed|2 Minute|
+|Dependency| A lecturer should be registered.|
+|Setup |A lecturer and student user should be created.|
+|Procedure| [A01] review student information|
+| |[A02] Select “approve or Reject”|
+|  | [V01] Student information will be updated.|
+|Cleanup| Go back to previous page|
+
+
