@@ -166,5 +166,51 @@ request.
 | --  | ---------   | ------- | ------------------- |
 |P_LEC.05|   | M |Lecturer will be able to view the student information and document and decide whether to reject or approve the request|
 
- 
+6. Detailed Test Cases
 
+6.1 RB_BTN.01
+|TC_ID RB_BTN.01|Purpose Starts register page correctly.|
+| --  | ---------   |
+|Requirements |Priority Low|
+|Estimated Time Needed|30 Sec.|
+|Dependency| The program is executed.|
+|Setup| The program should install on the computer.|
+|Procedure |[A01] Select “Register” button from main menu.|
+| |[V01] Register page will be displayed on the screen.|
+|Cleanup |Go back to previous page|
+
+6.2 UL_BTN.02
+|TC_ID| UL_BTN.02|
+| --  | ---------   |
+|Purpose| Upload Document|
+|Requirements|Priority High|
+|Estimated Time Needed |30 Sec.|
+|Dependency| The program is executed.|
+|Setup |The program should install on the computer.|
+|Procedure| [A01] Select “Upload” button |
+| | [V01] Upload process will be started.|
+|Cleanup| Go back to previous page|
+
+6.3 ARADDL_BTN.03
+|TC_ID| ARADDL_BTN.03|
+| --  | ---------   |
+|Purpose| Select User Role|
+|Requirements|Priority High|
+|Estimated Time Needed|2 Minutes|
+|Dependency| -|
+|Setup |An admin user should be created.|
+|Procedure| [A01] Select A user from the drop down list|
+| |[A02] Update the user role|
+|Cleanup| Exit|
+
+6.3 ARADDL_BTN.03
+|TC_ID| ARADDL_BTN.03|
+| --  | ---------   |
+|Purpose| Select User Role|
+|Requirements|Priority High|
+|Estimated Time Needed|2 Minutes|
+|Dependency| -|
+|Setup |An admin user should be created.|
+|Procedure| [A01] Select A user from the drop down list|
+| |[A02] Update the user role|
+|Cleanup| Exit|
