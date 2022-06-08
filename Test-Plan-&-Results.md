@@ -45,38 +45,76 @@ used different GUI’s for each user mode.
 
 5.1.1.1.1 Register Button
 
-Student can select the register button. If Register Button is selected, the student will fill information about 
+  Student can select the register button. If Register Button is selected, the student will fill information about 
 him/herself.
 
 5.1.1.1.2 Upload Document
 
-Student shall be able to upload his/her transcript and coer form document to the system.
+  Student shall be able to upload his/her transcript and coer form document to the system.
 
 5.1.1.1.3 Signup Button
 
-Student can select the signup button and enter the system
+  Student can select the signup button and enter the system
 
 5.1.1.1.4 Admin Role Assignment Drop Down List
 
-Admin user shall be able to select a role from the drop down list.
+  Admin user shall be able to select a role from the drop down list.
 
 5.1.1.1.5 Student List Edit Button
 
-User shall be able to select the edit button after clicking coordinator page will be 
+  User shall be able to select the edit button after clicking coordinator page will be 
 displayed.
 
 5.1.1.1.6 Curriculum Drop Down List
 
-User shall be able to select a department to view the curriculum.
+  User shall be able to select a department to view the curriculum.
 
 5.1.1.1.7Coordinator Save Button
 
-User shall be able to click the save button to safe the information.
+  User shall be able to click the save button to safe the information.
  
 5.1.1.1.8Student List Page Button
 
-User shall be able to select the student list page button to return to the student list page. 
+  User shall be able to select the student list page button to return to the student list page. 
 
 5.1.1.1.9Approve / Reject Button
 
-User shall be able to select Approve or Reject to confirm the information.
+  User shall be able to select Approve or Reject to confirm the information.
+
+
+5.1.2 Test Cases
+
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|RB_BTN.01|   | L | Select “REGISTER” button. After selecting, register page will be displayed.|
+
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|UL_BTN.02|   | H | Select “Upload” button. After selecting, a field do upload a pdf document will be displayed.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|UARADDL_BTN.03|   | H | Select “Admin Role Assignment Drop Down List” button. After Selecting shall be able to select a role from the drop down list.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|SLEB_BTN.04|   | H | Select “Student list Edit Button” button. After selecting, the edit button coordinator page will be displayed|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|CDDL_BTN.05|   | H | Select “Curriculum Drop Down List” button. After selecting, correspondent syllabus will be displayed.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|CSB_BTN.06|   | H | Select “Coordinator Save Button” button. After selecting, iformation will be saved in the system.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|SLPB_BTN.07|   | H | Select “Student List Page Button” button. After selecting, 
+ Student list page will be displayed.|
+
+|TC ID|Requirements |Priority | Scenario Description|
+| --  | ---------   | ------- | ------------------- |
+|AR_BTN.08|   | H | Select “Approve / Reject” button. After selecting, information will be marked as approved or reject|
