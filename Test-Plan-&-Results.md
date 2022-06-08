@@ -302,4 +302,28 @@ request.
 |  | [V01] Student information will be updated.|
 |Cleanup| Go back to previous page|
 
+7 Test Results
+
+|TC_ID| Priority|Date Run| Explanation|
+|-----|---------|-------|-------------|
+|RB_BTN.01| Low|25.05.2022| Pass|
+|UL_BTN.02| High|25.05.2022| Pass|
+|ARADDL_BTN.03| High|25.05.2022| Pass|
+|SELB_BTN.04| High|25.05.2022| Pass|
+|RCDDL_BTN.05| High|25.05.2022| Pass|
+|CSB_BTN.06| High|25.05.2022| Pass|
+|P_AP.03| Medium|25.05.2022| Pass|
+|P_APP.01| High|25.05.2022| Pass|
+|P_CORD.05| High|25.05.2022| Pass|
+|P_LEC.06| Medium|25.05.2022| Pass|
+
+7.1 Summery
+
+|Priority| Numbers of TC’s|Executed| Passed|
+|-----|---------|-------|-------------|
+|High| 7|7| 7|
+|Medium| 2|2| 2|
+|Low| 1|1| 1|
+|Total| 10|10| 10|
+
 
