@@ -214,3 +214,15 @@ request.
 |Procedure| [A01] Select A user from the drop down list|
 | |[A02] Update the user role|
 |Cleanup| Exit|
+
+6.4 SELB_BTN.04
+|TC_ID| SELB_BTN.04|
+| --  | ---------   |
+|Purpose| Select Student List Edit Button|
+|Requirements|Priority High|
+|Estimated Time Needed|2 Minutes|
+|Dependency| -|
+|Setup |An coordinator user should be created.|
+|Procedure| [A01] Press student list button edit button|
+| |[A02] Navigate to the coordinator page|
+|Cleanup| Go back to previous page|
